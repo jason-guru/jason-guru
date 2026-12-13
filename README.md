@@ -14,7 +14,7 @@ I’m a **full-stack developer** who thrives at the intersection of clean code, 
 
 ---
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=jason-guru&show_icons=true&hide_border=true" alt="GitHub Stats" />
-</p>
+</p> -->
 
